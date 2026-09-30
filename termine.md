@@ -16,7 +16,7 @@ permalink: /termine/
 * 11.07. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 * 08.08. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 * 12.09. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
-* 10.10. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
+* 17.10. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung <- Mussten wir hierhin verschieben
 * 14.11. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 * 12.12. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 
