@@ -12,7 +12,7 @@ permalink: /termine/
 * 13.03. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 * 10.04. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 * 08.05. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung <- Termin noch nicht sicher!
-* 19.06. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung <- 3. SA (2. SA ist Pfingstsamstag)
+* 19.06. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung <- Achtung, dritter SA
 * 10.07. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 * 14.08. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
 * 11.09. - Ab 14 Uhr in der Dieter-Kaltenbach-Stiftung
