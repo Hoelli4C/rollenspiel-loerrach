@@ -24,6 +24,6 @@ permalink: /termine/
 * LoeRoWo LVI vom 04.05. - 09.05.2027 im Haus Sonnhalde in Lenzkirch
 * LoeRoWo LVII vom 29.09. - 03.10.2027 im Haus Sonnhalde in Lenzkirch
 
-* ### LoeRoWo 2028 ###
+### LoeRoWo 2028 ###
 * LoeRoWo LVIII vom 26.04. - 01.05.2028 im Haus Sonnhalde in Lenzkirch
 * LoeRoWo LIX vom 27.09. - 03.10.2028 im Haus Sonnhalde in Lenzkirch
